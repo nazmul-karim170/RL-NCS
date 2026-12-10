@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+    <style>.b{fill:#fff;stroke:#444;stroke-width:1.5}.q{fill:#e8f0fb;stroke:#2c5aa0;stroke-width:1.6}.e{fill:#fdf1e3;stroke:#d08400;stroke-width:1.5}.g{fill:#eaf6ea;stroke:#2e7d32;stroke-width:1.5}.t{fill:#222}.s{fill:#555;font-size:12px}.l{stroke:#444;stroke-width:1.5;fill:none;marker-end:url(#a)}</style>
+  </defs>
+  <rect width="1000" height="310" fill="#fff"/>
+  <rect x="15" y="40" width="160" height="80" rx="8" class="b"/><text x="95" y="68" text-anchor="middle" class="t">Time-varying</text><text x="95" y="88" text-anchor="middle" class="t">sparse signal x_t</text><text x="95" y="107" text-anchor="middle" class="s">N = 200, ROI = support</text>
+  <path d="M175,80 L215,80" class="l"/>
+  <rect x="215" y="30" width="200" height="100" rx="8" class="e"/><text x="315" y="55" text-anchor="middle" class="t">Non-uniform sensing</text><text x="315" y="77" text-anchor="middle" class="s">y_t = Φ_t x_t + noise, M = 60</text><text x="315" y="97" text-anchor="middle" class="s">column energy ∝ importance η(n)</text><text x="315" y="115" text-anchor="middle" class="s">(ROI 0.7, non-ROI 0.3)</text>
+  <path d="M415,80 L455,80" class="l"/>
+  <rect x="455" y="40" width="170" height="80" rx="8" class="b"/><text x="540" y="68" text-anchor="middle" class="t">l1 recovery</text><text x="540" y="88" text-anchor="middle" class="s">min ||x||_1 s.t.</text><text x="540" y="105" text-anchor="middle" class="s">||y - Φx||_2 ≤ μ</text>
+  <path d="M625,80 L665,80" class="l"/>
+  <rect x="665" y="40" width="170" height="80" rx="8" class="b"/><text x="750" y="68" text-anchor="middle" class="t">State s_t, reward r_t</text><text x="750" y="88" text-anchor="middle" class="s">estimated ROI of x̂_t,</text><text x="750" y="105" text-anchor="middle" class="s">reconstruction error</text>
+  <path d="M750,120 L750,170" class="l"/>
+  <rect x="610" y="170" width="280" height="90" rx="8" class="q"/><text x="750" y="195" text-anchor="middle" class="t">Q-network (DQN, replay memory)</text><text x="750" y="217" text-anchor="middle" class="s">action a_t chooses the ROI predictor:</text><text x="750" y="237" text-anchor="middle" class="s">(1) LSTM forecast  (2) previous ROI</text>
+  <path d="M610,215 L520,215" class="l"/>
+  <rect x="300" y="175" width="220" height="80" rx="8" class="g"/><text x="410" y="203" text-anchor="middle" class="t">Predicted ROI for t+1</text><text x="410" y="223" text-anchor="middle" class="s">2-layer LSTM (200 units)</text><text x="410" y="241" text-anchor="middle" class="s">joint loss with Q-network</text>
+  <path d="M315,175 L315,130" class="l"/>
+  <text x="20" y="290" class="s">Design Φ_(t+1) from the predicted ROI; ε-greedy exploration; target network updated every τ = 100 steps (paper Sec. 5: γ = 0.1, ρ = 0.2, Tmax = 30000).</text>
+</svg>
