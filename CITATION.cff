@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "RL-NCS: Reinforcement Learning Based Data-Driven Approach for Nonuniform Compressed Sensing"
+type: software
+authors:
+  - family-names: Karim
+    given-names: Nazmul
+  - family-names: Zaeemzadeh
+    given-names: Alireza
+  - family-names: Rahnavard
+    given-names: Nazanin
+repository-code: "https://github.com/nazmul-karim170/RL-NCS"
+license: MIT
+keywords: [compressed sensing, reinforcement learning, LSTM, DQN, region of interest]
+preferred-citation:
+  type: conference-paper
+  title: "RL-NCS: Reinforcement Learning Based Data-Driven Approach for Nonuniform Compressed Sensing"
+  authors:
+    - family-names: Karim
+      given-names: Nazmul
+    - family-names: Zaeemzadeh
+      given-names: Alireza
+    - family-names: Rahnavard
+      given-names: Nazanin
+  collection-title: "2019 IEEE 29th International Workshop on Machine Learning for Signal Processing (MLSP)"
+  year: 2019
+  start: 1
+  end: 6
+  doi: "10.1109/MLSP.2019.8918768"
